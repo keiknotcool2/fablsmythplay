@@ -18,7 +18,27 @@
         "The first version introduces MMO to Solo mode via the burger button beside “Start Game.”",
         "For the launch, free 10 Intertwined Fates."
       ],
-      "modes": [ { "name": "MMO" }, { "name": "Solo" } ]
+      "modes": [
+        {
+          "name": "MMO",
+          "image": 0,
+          "selectedImage": 0
+        },
+        {
+          "name": "Solo",
+          "image": 0,
+          "selectedImage": 0
+        }
+      ],
+      "titleImage": 0,
+      "headlineImage": 0,
+      "newsImage": 0,
+      "startImage": 0,
+      "launchingImage": 0,
+      "retryImage": 0,
+      "modeImage": 0,
+      "menuImage": 0
     }
-  ]
+  ],
+  "gridImage": 0
 }
