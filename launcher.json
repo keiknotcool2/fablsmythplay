@@ -21,13 +21,11 @@
       "modes": [
         {
           "name": "MMO",
-          "image": 0,
-          "selectedImage": 0
+          "image": 0
         },
         {
           "name": "Solo",
-          "image": 0,
-          "selectedImage": 0
+          "image": 0
         }
       ],
       "titleImage": 0,
@@ -36,9 +34,9 @@
       "startImage": 0,
       "launchingImage": 0,
       "retryImage": 0,
-      "modeImage": 0,
-      "menuImage": 0
+      "modeImage": 0
     }
   ],
-  "gridImage": 0
+  "gridImage": 0,
+  "gamesMenuImage": 0
 }
